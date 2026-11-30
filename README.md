@@ -5,7 +5,7 @@
 **A curated directory of Claude Code plugins, skills, and MCP integrations.**
 
 [![Awesome](https://img.shields.io/badge/awesome-list-FC60A8?style=flat-square&logo=awesomelists&logoColor=white)](https://awesome.re)
-[![Plugins](https://img.shields.io/badge/plugins-34-D97757?style=flat-square)](#contents)
+[![Plugins](https://img.shields.io/badge/plugins-35-D97757?style=flat-square)](#contents)
 [![Last commit](https://img.shields.io/github/last-commit/PenguinMiaou/awesome-claude-code-plugins?style=flat-square&label=updated)](https://github.com/PenguinMiaou/awesome-claude-code-plugins/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](https://creativecommons.org/publicdomain/zero/1.0/)
@@ -24,7 +24,7 @@ Entries within each category are ordered by GitHub stars, refreshed daily.
 | [Multi-Agent & Orchestration](#multi-agent--orchestration) | 4 | [Productivity & Workflow](#productivity--workflow) | 5 |
 | [Memory & Context](#memory--context) | 2 | [UI & Notifications](#ui--notifications) | 3 |
 | [AI Model Integration](#ai-model-integration) | 1 | [Plugin Development](#plugin-development) | 1 |
-| [Code Quality & Review](#code-quality--review) | 3 | | |
+| [Code Quality & Review](#code-quality--review) | 4 | | |
 
 ## Installing a plugin
 
@@ -102,6 +102,7 @@ Review loops, language servers, and structured development workflows.
 | **[claude-review-loop](https://github.com/hamelsmu/claude-review-loop)**<br><sub>hamelsmu</sub> | Automated code review loop with Codex. | ★ 734 |
 | **[claude-code-lsps](https://github.com/Piebald-AI/claude-code-lsps)**<br><sub>Piebald-AI</sub> | Plugin marketplace of LSP servers for Claude Code. | ★ 520 |
 | **[cc-blueprint-toolkit](https://github.com/croffasia/cc-blueprint-toolkit)**<br><sub>croffasia</sub> | Blueprint-driven development workflow. | ★ 199 |
+| **[Soloknuckle](https://github.com/z99wE/soloknuckle)**<br><sub>z99wE</sub> | Local production-hygiene gate with secret scanning, command firewall and test-quality checks. | ★ |
 
 ## Browser & Web
 
