@@ -5,7 +5,7 @@
 **A curated directory of Claude Code plugins, skills, and MCP integrations.**
 
 [![Awesome](https://img.shields.io/badge/awesome-list-FC60A8?style=flat-square&logo=awesomelists&logoColor=white)](https://awesome.re)
-[![Plugins](https://img.shields.io/badge/plugins-34-D97757?style=flat-square)](#contents)
+[![Plugins](https://img.shields.io/badge/plugins-35-D97757?style=flat-square)](#contents)
 [![Last commit](https://img.shields.io/github/last-commit/PenguinMiaou/awesome-claude-code-plugins?style=flat-square&label=updated)](https://github.com/PenguinMiaou/awesome-claude-code-plugins/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](https://creativecommons.org/publicdomain/zero/1.0/)
@@ -22,7 +22,7 @@ Entries within each category are ordered by GitHub stars, refreshed daily.
 | [Marketplaces & Directories](#marketplaces--directories) | 4 | [DevOps & Infrastructure](#devops--infrastructure) | 4 |
 | [Communication Channels](#communication-channels) | 2 | [Language & Framework Specific](#language--framework-specific) | 3 |
 | [Multi-Agent & Orchestration](#multi-agent--orchestration) | 4 | [Productivity & Workflow](#productivity--workflow) | 5 |
-| [Memory & Context](#memory--context) | 2 | [UI & Notifications](#ui--notifications) | 3 |
+| [Memory & Context](#memory--context) | 2 | [UI & Notifications](#ui--notifications) | 4 |
 | [AI Model Integration](#ai-model-integration) | 1 | [Plugin Development](#plugin-development) | 1 |
 | [Code Quality & Review](#code-quality--review) | 3 | | |
 
@@ -153,6 +153,7 @@ See what Claude Code is doing, and get told when it needs you.
 | **[claude-hud](https://github.com/jarrodwatts/claude-hud)**<br><sub>jarrodwatts</sub> | Shows context usage, active tools, running agents, and todo progress. | ★ 29.4k |
 | **[agent-notifications](https://github.com/777genius/agent-notifications)**<br><sub>777genius</sub> | Desktop and webhook alerts with sounds and click-to-focus on macOS, Linux, and Windows. | ★ 843 |
 | **[claude-codex-windows-notify](https://github.com/Tomauskasz/claude-codex-windows-notify)**<br><sub>Tomauskasz</sub> | Native Windows popups for Claude Code, Codex, and OpenCode with session preview and click-to-focus. | ★ 0 |
+| **[contextville](https://github.com/hollowbit-dev/contextville)**<br><sub>hollowbit-dev</sub> | 3D city in the browser that grows with output tokens and shows when Claude is working or done.<br>`/plugin marketplace add hollowbit-dev/contextville`<br>`/plugin install contextville@contextville` | ★ |
 
 ## Plugin Development
 
