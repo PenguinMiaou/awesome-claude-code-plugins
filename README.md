@@ -43,7 +43,7 @@ Run `/plugin` to browse and manage what you have installed. MCP servers and stan
 
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
-| **[claude-plugins-official](https://github.com/anthropics/claude-plugins-official)**<br><sub>anthropics</sub> | Anthropic-managed directory of high-quality Claude Code plugins. The canonical source. | ★ 49.5k |
+| **[claude-plugins-official](https://github.com/anthropics/claude-plugins-official)**<br><sub>anthropics</sub> | Anthropic-managed directory of high-quality Claude Code plugins. The canonical source. | ★ 49.6k |
 
 ## Marketplaces & Directories
 
@@ -52,8 +52,8 @@ Curated collections you can add as a marketplace in one command.
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
 | **[tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace)**<br><sub>jeremylongshore</sub> | Model-agnostic agent-skills platform with verified adapters and the ccpi package manager. | ★ 3k |
-| **[superpowers-marketplace](https://github.com/obra/superpowers-marketplace)**<br><sub>obra</sub> | Curated Claude Code plugin marketplace. | ★ 1.4k |
-| **[plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)**<br><sub>team-attention</sub> | Claude Code plugins for power users. | ★ 834 |
+| **[superpowers-marketplace](https://github.com/obra/superpowers-marketplace)**<br><sub>obra</sub> | Curated Claude Code plugin marketplace. | ★ 1.3k |
+| **[plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)**<br><sub>team-attention</sub> | Claude Code plugins for power users. | ★ 835 |
 | **[skills-curated](https://github.com/trailofbits/skills-curated)**<br><sub>trailofbits</sub> | Community-vetted plugin marketplace from Trail of Bits. | ★ 554 |
 
 ## Communication Channels
@@ -62,7 +62,7 @@ Bridge Claude Code with messaging platforms.
 
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
-| **[nanoclaw](https://github.com/nanocoai/nanoclaw)**<br><sub>nanocoai</sub> | Container-isolated agent that connects to WhatsApp, Telegram, Slack, Discord, and Gmail. | ★ 31.2k |
+| **[nanoclaw](https://github.com/nanocoai/nanoclaw)**<br><sub>nanocoai</sub> | Container-isolated agent that connects to WhatsApp, Telegram, Slack, Discord, and Gmail. | ★ 31.3k |
 | **[claude-channel-whatsapp](https://github.com/PenguinMiaou/claude-channel-whatsapp)**<br><sub>PenguinMiaou</sub> | Chat with Claude Code from WhatsApp through an MCP channel.<br>`/plugin marketplace add PenguinMiaou/claude-channel-whatsapp`<br>`/plugin install whatsapp@local` | ★ 2 |
 
 ## Multi-Agent & Orchestration
@@ -71,7 +71,7 @@ Coordinate multiple Claude Code instances working together.
 
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
-| **[ruflo](https://github.com/ruvnet/ruflo)**<br><sub>ruvnet</sub> | Multi-agent swarm orchestration with adaptive memory and vector RAG. | ★ 83.7k |
+| **[ruflo](https://github.com/ruvnet/ruflo)**<br><sub>ruvnet</sub> | Multi-agent swarm orchestration with adaptive memory and vector RAG. | ★ 84k |
 | **[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)**<br><sub>Yeachan-Heo</sub> | Teams-first multi-agent orchestration for Claude Code. | ★ 41.3k |
 | **[vibe-kanban](https://github.com/BloopAI/vibe-kanban)**<br><sub>BloopAI</sub> | Kanban-style task management for Claude Code, Codex, and other coding agents. | ★ 29k |
 | **[claude-octopus](https://github.com/nyldn/claude-octopus)**<br><sub>nyldn</sub> | Runs several AI models on the same task so disagreements surface before you ship. | ★ 4.6k |
@@ -91,7 +91,7 @@ Route Claude Code to other models and providers.
 
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
-| **[claude-code-router](https://github.com/musistudio/claude-code-router)**<br><sub>musistudio</sub> | Routes Claude Code requests across models and providers from one local control plane. | ★ 38.5k |
+| **[claude-code-router](https://github.com/musistudio/claude-code-router)**<br><sub>musistudio</sub> | Routes Claude Code requests across models and providers from one local control plane. | ★ 38.6k |
 
 ## Code Quality & Review
 
@@ -117,7 +117,7 @@ Cloud, infrastructure, deployment, and remote machines.
 
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
-| **[agent-skills](https://github.com/hashicorp/agent-skills)**<br><sub>hashicorp</sub> | Agent skills and plugins for Terraform, Vault, and other HashiCorp products. | ★ 955 |
+| **[agent-skills](https://github.com/hashicorp/agent-skills)**<br><sub>hashicorp</sub> | Agent skills and plugins for Terraform, Vault, and other HashiCorp products. | ★ 956 |
 | **[pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin)**<br><sub>pinecone-io</sub> | Official Pinecone vector database marketplace. | ★ 69 |
 | **[ReMCP](https://github.com/getremcp/remcp)**<br><sub>getremcp</sub> | OAuth-protected terminal, file, browser, and desktop access to computers you pair. | ★ 5 |
 | **[shipvela](https://github.com/stefanautomateed/shipvela-codex)**<br><sub>stefanautomateed</sub> | Owner-approved website publishing through an OAuth MCP connector. Requires a Shipvela account. | ★ 0 |
@@ -139,7 +139,7 @@ Opinionated setups and task-specific skill sets.
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
 | **[gstack](https://github.com/garrytan/gstack)**<br><sub>garrytan</sub> | Garry Tan's Claude Code setup: 23 opinionated tools for product, design, engineering, and QA roles. | ★ 143k |
-| **[career-ops](https://github.com/career-ops-hq/career-ops)**<br><sub>career-ops-hq</sub> | Job search agent that scores listings against your CV and tailors resumes and cover letters. | ★ 87.6k |
+| **[career-ops](https://github.com/career-ops-hq/career-ops)**<br><sub>career-ops-hq</sub> | Job search agent that scores listings against your CV and tailors resumes and cover letters. | ★ 87.8k |
 | **[NotFair](https://github.com/nowork-studio/notfair-plugin)**<br><sub>nowork-studio</sub> | SEO, GEO, and ad skills with Google Ads, Meta Ads, Search Console, and GA4 MCP. Formerly toprank. | ★ 4.4k |
 | **[ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer)**<br><sub>muratcankoylan</sub> | Autonomous AI copywriter. | ★ 782 |
 | **[Docsy](https://github.com/getremcp/docsy-plugin)**<br><sub>getremcp</sub> | Version-specific developer docs with source citations over OAuth MCP. | ★ 1 |
@@ -151,7 +151,7 @@ See what Claude Code is doing, and get told when it needs you.
 | Plugin | Description | Stars |
 | :--- | :--- | :---: |
 | **[claude-hud](https://github.com/jarrodwatts/claude-hud)**<br><sub>jarrodwatts</sub> | Shows context usage, active tools, running agents, and todo progress. | ★ 29.4k |
-| **[agent-notifications](https://github.com/777genius/agent-notifications)**<br><sub>777genius</sub> | Desktop and webhook alerts with sounds and click-to-focus on macOS, Linux, and Windows. | ★ 842 |
+| **[agent-notifications](https://github.com/777genius/agent-notifications)**<br><sub>777genius</sub> | Desktop and webhook alerts with sounds and click-to-focus on macOS, Linux, and Windows. | ★ 843 |
 | **[claude-codex-windows-notify](https://github.com/Tomauskasz/claude-codex-windows-notify)**<br><sub>Tomauskasz</sub> | Native Windows popups for Claude Code, Codex, and OpenCode with session preview and click-to-focus. | ★ 0 |
 
 ## Plugin Development
