@@ -144,6 +144,8 @@ Opinionated setups and task-specific skill sets.
 | **[ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer)**<br><sub>muratcankoylan</sub> | Autonomous AI copywriter. | ★ 782 |
 | **[Docsy](https://github.com/getremcp/docsy-plugin)**<br><sub>getremcp</sub> | Version-specific developer docs with source citations over OAuth MCP. | ★ 1 |
 
+| **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)**<br><sub>IMBAwallet</sub> | MIT Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`), Agent Skill, and hosted MCP servers (keyless docs + Ed25519 prepaid spend) for virtual Visa/MC cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints. | — |
+
 ## UI & Notifications
 
 See what Claude Code is doing, and get told when it needs you.
