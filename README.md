@@ -143,6 +143,7 @@ Opinionated setups and task-specific skill sets.
 | **[NotFair](https://github.com/nowork-studio/notfair-plugin)**<br><sub>nowork-studio</sub> | SEO, GEO, and ad skills with Google Ads, Meta Ads, Search Console, and GA4 MCP. Formerly toprank. | ★ 4.4k |
 | **[ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer)**<br><sub>muratcankoylan</sub> | Autonomous AI copywriter. | ★ 785 |
 | **[Docsy](https://github.com/getremcp/docsy-plugin)**<br><sub>getremcp</sub> | Version-specific developer docs with source citations over OAuth MCP. | ★ 1 |
+| **[tenderline](https://github.com/vividanalyticsuk/tenderline-ai-integrations)**<br><sub>vividanalyticsuk</sub> | UK public procurement intelligence plugin: 4 MIT skills (`find-tenders`, `bid-no-bid`, `buyer-research`, `win-analysis`) + hosted OAuth MCP server (`https://mcp.tenderline.uk/mcp`, [setup guide](https://tenderline.uk/ai-assistant)). | ★ 0 |
 
 ## UI & Notifications
 
